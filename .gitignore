@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+*.gif
+# generated documentation
+docs/_build/
+docs/auto_examples/
+docs/generated/
+docs/sg_execution_times.rst
