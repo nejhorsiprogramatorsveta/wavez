@@ -1,7 +1,7 @@
 from importlib.metadata import version as get_version
 
 project = "wavez"
-author = "nejhorsiprogramatorsveta"
+author = "Michal Zatloukal"
 copyright = f"2026, {author}"
 release = get_version("wavez")
 version = release
