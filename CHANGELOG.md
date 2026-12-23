@@ -2,7 +2,7 @@
 
 Versions follow [semantic versioning](https://semver.org): `major.minor.patch`.
 
-## 0.1.0 (unreleased)
+## 0.1.0 (2026-12-23)
 
 First release.
 
