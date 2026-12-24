@@ -29,7 +29,7 @@ E_minus_z, E_plus_z = model.calculate_fields(z_values)
 
 fig, animation = gif_animation.intensity_gif(
     np.abs(E_minus_z)**2 + np.abs(E_plus_z)**2, z_values, R=R, x=x,
-    filename="beam.gif", save=False,
+    filename="beam_light.gif", save=False,
 )
 
 # %%
